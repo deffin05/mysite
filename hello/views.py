@@ -5,7 +5,7 @@ from django.shortcuts import render
 
 
 def index(request):
-    return HttpResponse('<h1 style="color:green;">Hello from the first app</h1>')
+    return HttpResponse('<body style="background-color:#44444E; display: flex; justify-content: center"><h1 style="color:#D3DAD9; font-size: 6rem">¯\_(ツ)_/¯</h1></body>')
 
 
 def fancy_index(request):
